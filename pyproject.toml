@@ -1,0 +1,9 @@
+[project]
+name = "fluxerpy-example-bot"
+version = "0.1.0"
+description = "A simple template with good code practices already in place for new fluxer.py bot developers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dotenv>=0.9.9",
+]
